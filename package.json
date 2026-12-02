@@ -1,0 +1,28 @@
+{
+  "name": "portfolio-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for Ajay Yadav's portfolio (aduttya.com)",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "npm run build && node dist/server.js",
+    "smoke": "node scripts/smoke.mjs",
+    "inspect": "npx @modelcontextprotocol/inspector",
+    "dev:local": "npm run build && PROFILE_SOURCE=../myportfolio/_site/profile.json node dist/server.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
